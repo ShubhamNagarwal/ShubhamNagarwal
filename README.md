@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0b7285,100:4285F4&height=200&section=header&text=Shubham%20Nagarwal&fontSize=48&fontColor=ffffff&fontAlignY=36&desc=DevOps%20Engineer%20%C2%B7%20CKA%20%C2%B7%20Google%20Cloud%20%C2%B7%20Kubernetes&descSize=18&descAlignY=58&animation=fadeIn" alt="Shubham Nagarwal, DevOps Engineer, Certified Kubernetes Administrator" width="100%">
+  <img src="assets/banner.svg" alt="Hi, I'm Shubham. DevOps Engineer, CKA, Google Cloud, Kubernetes" width="100%">
 </p>
 
 <p align="center">
