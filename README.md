@@ -26,6 +26,29 @@ system administration. I'm a **Certified Kubernetes Administrator**.
 - **How I work:** measure, prove, dry-run, then change. Every destructive script I write defaults
   to a dry run.
 
+## Tech stack
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=gcp,aws,kubernetes,docker,ansible,githubactions,linux,ubuntu,bash,py&perline=10" alt="Google Cloud, AWS, Kubernetes, Docker, Ansible, GitHub Actions, Linux, Ubuntu, Bash, Python">
+  <br>
+  <img src="https://skillicons.dev/icons?i=grafana,nginx,postgres,mysql,mongodb,redis,git,github&perline=8" alt="Grafana, Nginx, PostgreSQL, MySQL, MongoDB, Redis, Git, GitHub">
+</p>
+
+| Area | Tools |
+|---|---|
+| Cloud | Google Cloud (Compute Engine, GKE, Cloud SQL, Filestore, Cloud Storage, Artifact Registry), AWS, VMware |
+| Kubernetes | GKE Standard and Autopilot, Helm, HPA, VPA, RBAC, HPE Ezmeral Runtime Enterprise |
+| CI/CD and automation | GitHub Actions, Docker, Ansible, Bash, Python |
+| Observability | Grafana, Cloud Monitoring, Cloud Logging, audit logs, Pub/Sub, Slack alerting |
+| Data | PostgreSQL, MySQL, MongoDB, Redis, BigQuery, Apache Spark, Apache Airflow |
+| Web and OS | Nginx, Apache, CentOS, Ubuntu |
+
+## Certification and education
+
+- **Certified Kubernetes Administrator (CKA)**, The Linux Foundation
+- **Master of Computer Applications**, ISBM University, 2023
+- **Bachelor of Computer Applications**, Jaipur National University, 2019
+
 ## Impact in numbers
 
 <table>
@@ -67,39 +90,6 @@ system administration. I'm a **Certified Kubernetes Administrator**.
     </td>
   </tr>
 </table>
-
-## Experience
-
-| When | Role | Focus |
-|---|---|---|
-| Mar 2025 – present | **DevOps Engineer** | Support for enterprise Kubernetes and analytics platforms (HPE Ezmeral Runtime Enterprise and Unified Analytics): Kubernetes workloads, Spark, Airflow, RBAC, escalations to engineering |
-| Oct 2023 – Dec 2024 | **DevOps Engineer I** (remote) | Application onboarding to Kubernetes, GitHub Actions pipelines to Artifact Registry, Postgres failover testing, Grafana-based issue resolution |
-| Jan 2021 – Sep 2023 | **Linux System Administrator** | CentOS and Ubuntu servers, backup and recovery, log and performance monitoring, cron automation |
-
-Full history on [LinkedIn](https://www.linkedin.com/in/shubhamnagarwal).
-
-## Tech stack
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=gcp,aws,kubernetes,docker,ansible,githubactions,linux,ubuntu,bash,py&perline=10" alt="Google Cloud, AWS, Kubernetes, Docker, Ansible, GitHub Actions, Linux, Ubuntu, Bash, Python">
-  <br>
-  <img src="https://skillicons.dev/icons?i=grafana,nginx,postgres,mysql,mongodb,redis,git,github&perline=8" alt="Grafana, Nginx, PostgreSQL, MySQL, MongoDB, Redis, Git, GitHub">
-</p>
-
-| Area | Tools |
-|---|---|
-| Cloud | Google Cloud (Compute Engine, GKE, Cloud SQL, Filestore, Cloud Storage, Artifact Registry), AWS, VMware |
-| Kubernetes | GKE Standard and Autopilot, Helm, HPA, VPA, RBAC, HPE Ezmeral Runtime Enterprise |
-| CI/CD and automation | GitHub Actions, Docker, Ansible, Bash, Python |
-| Observability | Grafana, Cloud Monitoring, Cloud Logging, audit logs, Pub/Sub, Slack alerting |
-| Data | PostgreSQL, MySQL, MongoDB, Redis, BigQuery, Apache Spark, Apache Airflow |
-| Web and OS | Nginx, Apache, CentOS, Ubuntu |
-
-## Certification and education
-
-- **Certified Kubernetes Administrator (CKA)**, The Linux Foundation
-- **Master of Computer Applications**, ISBM University, 2023
-- **Bachelor of Computer Applications**, Jaipur National University, 2019
 
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:4285F4,100:0b7285&height=110&section=footer" alt="" width="100%">
