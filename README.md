@@ -1,27 +1,30 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0b7285,100:4285F4&height=200&section=header&text=Shubham%20Nagarwal&fontSize=48&fontColor=ffffff&fontAlignY=36&desc=DevOps%20Engineer%20%C2%B7%20Google%20Cloud%20%C2%B7%20Kubernetes%20%C2%B7%20FinOps&descSize=18&descAlignY=58&animation=fadeIn" alt="Shubham Nagarwal, DevOps Engineer" width="100%">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0b7285,100:4285F4&height=200&section=header&text=Shubham%20Nagarwal&fontSize=48&fontColor=ffffff&fontAlignY=36&desc=DevOps%20Engineer%20%C2%B7%20CKA%20%C2%B7%20Google%20Cloud%20%C2%B7%20Kubernetes&descSize=18&descAlignY=58&animation=fadeIn" alt="Shubham Nagarwal, DevOps Engineer, Certified Kubernetes Administrator" width="100%">
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1200&color=4285F4&center=true&vCenter=true&width=640&lines=DevOps+Engineer+on+Google+Cloud;Cut+a+multi-project+GCP+bill+by+79%25;GKE+right-sizing+with+zero+OOM+kills;Slack-first+monitoring+and+alerting" alt="DevOps Engineer on Google Cloud. Cut a multi-project GCP bill by 79%. GKE right-sizing with zero OOM kills. Slack-first monitoring and alerting.">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1200&color=4285F4&center=true&vCenter=true&width=640&lines=DevOps+Engineer+%C2%B7+5%2B+years+in+IT;Certified+Kubernetes+Administrator+(CKA);Cut+a+multi-project+GCP+bill+by+79%25;CI%2FCD+%C2%B7+GKE+%C2%B7+Observability+%C2%B7+FinOps" alt="DevOps Engineer, 5+ years in IT. Certified Kubernetes Administrator (CKA). Cut a multi-project GCP bill by 79%. CI/CD, GKE, observability, FinOps.">
 </p>
 
 <p align="center">
-  <a href="https://github.com/ShubhamNagarwal/GCP-Cost-Optimization"><img alt="Featured: GCP Cost Optimization" src="https://img.shields.io/badge/Featured-GCP%20Cost%20Optimization-0b7285?style=for-the-badge&logo=googlecloud&logoColor=white"></a>
-  <a href="https://github.com/ShubhamNagarwal/GCP-Alerts"><img alt="Featured: GCP Alerts" src="https://img.shields.io/badge/Featured-GCP%20Alerts-4285F4?style=for-the-badge&logo=slack&logoColor=white"></a>
+  <a href="https://www.linkedin.com/in/shubhamnagarwal"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-shubhamnagarwal-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"></a>
+  <img alt="Certified Kubernetes Administrator" src="https://img.shields.io/badge/CKA-Certified%20Kubernetes%20Administrator-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white">
+  <img alt="Location: Jaipur, India" src="https://img.shields.io/badge/Jaipur-India-555555?style=for-the-badge&logo=googlemaps&logoColor=white">
 </p>
 
 ## About me
 
-I'm a DevOps engineer who works on Google Cloud. I keep infrastructure reliable, observable and no
-more expensive than it needs to be.
+I'm a DevOps engineer with **5+ years in IT**: 3 years in DevOps, built on nearly 3 years of Linux
+system administration. I'm a **Certified Kubernetes Administrator**.
 
-- I run **cost engineering on GCP**: billing forensics in BigQuery, safe clean-up of idle resources,
-  storage re-tiering and GKE right-sizing.
-- I build **monitoring and alerting** that tells the team about a problem in Slack within a day, not
-  when the invoice arrives.
-- I work by **measure, prove, dry-run, then change**. Every destructive script I write defaults to a
-  dry run.
+- **Cloud and Kubernetes:** I deploy and run containerised workloads on GKE and enterprise
+  Kubernetes platforms, and troubleshoot them down to pods, quotas, RBAC and persistent volumes.
+- **CI/CD:** I build pipelines with GitHub Actions and shell scripting that build, tag and push
+  Docker images to Artifact Registry.
+- **Cost engineering:** I find and remove waste on GCP with the billing export, then prove each
+  saving against the bill.
+- **How I work:** measure, prove, dry-run, then change. Every destructive script I write defaults
+  to a dry run.
 
 ## Impact in numbers
 
@@ -65,19 +68,38 @@ more expensive than it needs to be.
   </tr>
 </table>
 
+## Experience
+
+| When | Role | Focus |
+|---|---|---|
+| Mar 2025 – present | **DevOps Engineer** | Support for enterprise Kubernetes and analytics platforms (HPE Ezmeral Runtime Enterprise and Unified Analytics): Kubernetes workloads, Spark, Airflow, RBAC, escalations to engineering |
+| Oct 2023 – Dec 2024 | **DevOps Engineer I** (remote) | Application onboarding to Kubernetes, GitHub Actions pipelines to Artifact Registry, Postgres failover testing, Grafana-based issue resolution |
+| Jan 2021 – Sep 2023 | **Linux System Administrator** | CentOS and Ubuntu servers, backup and recovery, log and performance monitoring, cron automation |
+
+Full history on [LinkedIn](https://www.linkedin.com/in/shubhamnagarwal).
+
 ## Tech stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=gcp,kubernetes,docker,linux,bash,py,postgres,git,github,nodejs&perline=10" alt="Google Cloud, Kubernetes, Docker, Linux, Bash, Python, PostgreSQL, Git, GitHub, Node.js">
+  <img src="https://skillicons.dev/icons?i=gcp,aws,kubernetes,docker,ansible,githubactions,linux,ubuntu,bash,py&perline=10" alt="Google Cloud, AWS, Kubernetes, Docker, Ansible, GitHub Actions, Linux, Ubuntu, Bash, Python">
+  <br>
+  <img src="https://skillicons.dev/icons?i=grafana,nginx,postgres,mysql,mongodb,redis,git,github&perline=8" alt="Grafana, Nginx, PostgreSQL, MySQL, MongoDB, Redis, Git, GitHub">
 </p>
 
 | Area | Tools |
 |---|---|
-| Cloud | Google Cloud: Compute Engine, GKE, Cloud SQL, Filestore, Cloud Storage, Artifact Registry |
-| Kubernetes | GKE Standard and Autopilot, Helm, HPA, VPA, cluster autoscaler |
-| Observability | Cloud Monitoring, Cloud Logging, audit logs, Pub/Sub, Cloud Functions, Slack alerting |
-| Cost and data | BigQuery billing export, committed-use discounts, budgets |
-| Scripting | Bash, Python, SQL |
+| Cloud | Google Cloud (Compute Engine, GKE, Cloud SQL, Filestore, Cloud Storage, Artifact Registry), AWS, VMware |
+| Kubernetes | GKE Standard and Autopilot, Helm, HPA, VPA, RBAC, HPE Ezmeral Runtime Enterprise |
+| CI/CD and automation | GitHub Actions, Docker, Ansible, Bash, Python |
+| Observability | Grafana, Cloud Monitoring, Cloud Logging, audit logs, Pub/Sub, Slack alerting |
+| Data | PostgreSQL, MySQL, MongoDB, Redis, BigQuery, Apache Spark, Apache Airflow |
+| Web and OS | Nginx, Apache, CentOS, Ubuntu |
+
+## Certification and education
+
+- **Certified Kubernetes Administrator (CKA)**, The Linux Foundation
+- **Master of Computer Applications**, ISBM University, 2023
+- **Bachelor of Computer Applications**, Jaipur National University, 2019
 
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:4285F4,100:0b7285&height=110&section=footer" alt="" width="100%">
