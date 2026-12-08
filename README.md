@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/banner.svg" alt="Hi, I'm Shubham. DevOps Engineer, CKA, Google Cloud, Kubernetes" width="100%">
+  <img src="assets/banner.svg?v=3" alt="Hi, I'm Shubham. DevOps Engineer, CKA, Google Cloud, Kubernetes" width="100%">
 </p>
 
 <p align="center">
