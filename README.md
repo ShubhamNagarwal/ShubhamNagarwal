@@ -10,6 +10,7 @@
   <a href="https://www.linkedin.com/in/shubhamnagarwal"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-shubhamnagarwal-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"></a>
   <img alt="Certified Kubernetes Administrator" src="https://img.shields.io/badge/CKA-Certified%20Kubernetes%20Administrator-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white">
   <img alt="Location: India" src="https://img.shields.io/badge/India-555555?style=for-the-badge&logo=googlemaps&logoColor=white">
+  <img alt="Open to remote roles" src="https://img.shields.io/badge/Open%20to-Remote%20roles-2ea44f?style=for-the-badge&logo=rocket&logoColor=white">
 </p>
 
 ## About me
